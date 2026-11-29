@@ -4,15 +4,15 @@
   "payloads": [
     {
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.1.0.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.1.0/disk-space-analyzer-v1.1.0.elf",
+      "filename": "disk-space-analyzer-v1.2.1.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.2.1/disk-space-analyzer-v1.2.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.1.0/disk-space-analyzer-v1.1.0.elf",
-      "description": "v1.1.0",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.2.1/disk-space-analyzer-v1.2.1.elf",
+      "description": "v1.2.1",
       "last_update": "2026-11-29",
-      "version": "v1.1.0",
+      "version": "v1.2.1",
       "category": "Uncategorized",
-      "checksum": "56737e4b1cf0008b484f1470f7fae6ffe2e45169ebd9bb070cdeacd39f1df510",
+      "checksum": "e1e11e76226cb6c20bebb9f4145f6202e26ca00e2d28a5431d94d04e4e4da38a",
       "icon_key": "b9a7f18bf4a06f3e85e87b1f7c2b91782d32af8b971faf287de6ca625a344444"
     },
     {
@@ -587,15 +587,15 @@
     },
     {
       "name": "ps5debug-NG",
-      "filename": "ps5debug-NG_v1.3.2.elf",
-      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.2/ps5debug-NG_v1.3.2.elf",
+      "filename": "ps5debug-NG_v1.3.3.elf",
+      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
       "source": "https://github.com/OpenSourcereR-dev/ps5debug-NG/releases",
-      "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.2/ps5debug-NG_v1.3.2.elf",
-      "description": "ps5debug-NG v1.3.2",
-      "last_update": "2026-09-23",
-      "version": "1.3.2",
+      "source_direct": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
+      "description": "ps5debug-NG v1.3.3",
+      "last_update": "2026-11-29",
+      "version": "1.3.3",
       "category": "Uncategorized",
-      "checksum": "949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3",
+      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "6df592aa9c746a82809a84316447fad81edc6f2c07a7f81c242c35251b40c0d4"
     },
     {
