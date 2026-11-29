@@ -83,14 +83,14 @@
     {
       "name": "davinci-core",
       "filename": "Davinci-Core-v1.0.elf",
-      "url": "https://github.com/B4ckd0orl/davinci-core/releases/download/v1.0.0/Davinci-Core-v1.0.elf",
+      "url": "https://github.com/B4ckd0orl/davinci-core/releases/download/v1.0.1/Davinci-Core-v1.0.elf",
       "source": "https://github.com/B4ckd0orl/davinci-core/releases",
-      "source_direct": "https://github.com/B4ckd0orl/davinci-core/releases/download/v1.0.0/Davinci-Core-v1.0.elf",
-      "description": "v1.0.0",
-      "last_update": "2026-11-21",
-      "version": "v1.0.0",
+      "source_direct": "https://github.com/B4ckd0orl/davinci-core/releases/download/v1.0.1/Davinci-Core-v1.0.elf",
+      "description": "v1.0.1",
+      "last_update": "2026-11-29",
+      "version": "v1.0.1",
       "category": "Uncategorized",
-      "checksum": "af874418fefbde9ba7269566e05f71309c7d6273511a07f57eac11a1a174fa99",
+      "checksum": "756ab6da634fe148f96d02ec0558a3283cc6304f834f1b90938f4d712ba0c505",
       "icon_key": "1dadd5305cef80afb38232acd59dfb6c7da443d186b6d34583aa66be22e86202"
     },
     {
