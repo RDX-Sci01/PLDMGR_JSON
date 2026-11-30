@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "kstuff-ng",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
+      "description": "Kstuff-ng v1.00",
+      "last_update": "2026-11-30",
+      "version": "v1.00",
+      "category": "Uncategorized",
+      "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
+      "icon_key": "859a0eb3087d38c1197b80d9093803f2a83308c36f8886781aa3335248357f6d"
+    },
+    {
       "name": "ps5-disk-space-analyzer",
       "filename": "disk-space-analyzer-v1.3.1.elf",
       "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.3.1/disk-space-analyzer-v1.3.1.elf",
