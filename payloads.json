@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5-payload-manager",
+      "filename": "pldmgr_v0.6.5.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "source": "https://github.com/itsPLK/ps5-payload-manager/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "description": "v0.6.5",
+      "last_update": "2026-11-30",
+      "version": "v0.6.5",
+      "category": "Uncategorized",
+      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
+      "icon_key": "6283134d56a171df338fa515d391966a1c8b9dd1a92c21d29dfcf6bfa80bb2c3"
+    },
+    {
       "name": "kstuff-ng",
       "filename": "kstuff.elf",
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
