@@ -548,15 +548,15 @@
     },
     {
       "name": "pldmgr",
-      "filename": "pldmgr_v0.6.4.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
+      "filename": "pldmgr_v0.6.5.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
       "source": "https://github.com/itsPLK/pldmgr/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
-      "description": "v0.6.4",
-      "last_update": "2026-11-28",
-      "version": "v0.6.4",
+      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "description": "v0.6.5",
+      "last_update": "2026-11-30",
+      "version": "v0.6.5",
       "category": "Uncategorized",
-      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
+      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
       "icon_key": "694c6b24bac2c86e7a8bf92c26a38f83a6a6b8157d1ae29177f47f3fa5b99448"
     },
     {
