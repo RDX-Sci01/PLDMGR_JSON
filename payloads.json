@@ -30,15 +30,15 @@
     },
     {
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.5.0.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
+      "filename": "disk-space-analyzer-v1.5.1.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.1/disk-space-analyzer-v1.5.1.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.0/disk-space-analyzer-v1.5.0.elf",
-      "description": "v1.5.0",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.5.1/disk-space-analyzer-v1.5.1.elf",
+      "description": "v1.5.1",
       "last_update": "2026-12-02",
-      "version": "v1.5.0",
+      "version": "v1.5.1",
       "category": "Uncategorized",
-      "checksum": "598f4c36eba6e45340aca3f4e86be3874f40b8c79a2452946ee85b3e476c295b",
+      "checksum": "5a1cd056724e974963e689772d49bc04cb02824e06b4fff22a2a57b073e13100",
       "icon_key": "b9a7f18bf4a06f3e85e87b1f7c2b91782d32af8b971faf287de6ca625a344444"
     },
     {
