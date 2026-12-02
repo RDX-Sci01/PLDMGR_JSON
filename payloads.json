@@ -665,15 +665,15 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.16.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf",
+      "filename": "ps5upload-13.0.17.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf",
-      "description": "v13.0.16",
-      "last_update": "2026-12-01",
-      "version": "v13.0.16",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf",
+      "description": "v13.0.17",
+      "last_update": "2026-12-02",
+      "version": "v13.0.17",
       "category": "Uncategorized",
-      "checksum": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60",
+      "checksum": "2a9bdd7081555db0c8d5921b1d60ec79ef4c04dd4781e4d65824a844d7a8a6b4",
       "icon_key": "485919645829456ac6e178bbe59b8d1e7956cdcf9a9c016bf5f48a99936ccf8d"
     },
     {
