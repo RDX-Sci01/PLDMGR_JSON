@@ -316,14 +316,14 @@
     {
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf",
-      "description": "OnionHEN v0.9.0",
-      "last_update": "2026-10-15",
-      "version": "v0.9.0",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "description": "OnionHEN v1.0.0-beta2",
+      "last_update": "2026-12-03",
+      "version": "v1.0.0-beta2",
       "category": "Uncategorized",
-      "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
+      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
       "icon_key": "e826da23aba8785f751289babd28c8636bc4220076ea2cb1618bd5f274fcb3ac"
     },
     {
