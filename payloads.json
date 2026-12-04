@@ -3,6 +3,32 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ESP32-S3-PS5-Audio-Sink.bin",
+      "filename": "ESP32-S3-PS5-Audio-Sink.bin",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/ESP32-S3-PS5-Audio-Sink.bin",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/ESP32-S3-PS5-Audio-Sink.bin",
+      "description": "HearBridge 1.4.3",
+      "last_update": "2026-11-19",
+      "version": "v1.4.3",
+      "category": "Uncategorized",
+      "checksum": "ac9a46603ca93a6227c7f4bc26cc63788a18576f4475f4034b56a5e41f69ec9d",
+      "icon_key": "233b461e078176f110d36d383ff6dafcbb1002892c8eb6280c7c55140e26a3cf"
+    },
+    {
+      "name": "HearBridge-1.4.3.elf",
+      "filename": "HearBridge-1.4.3.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
+      "description": "HearBridge 1.4.3",
+      "last_update": "2026-11-19",
+      "version": "v1.4.3",
+      "category": "Uncategorized",
+      "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
+      "icon_key": "440c57e179574588401539e75c9f1a9cf914cc6f0bda0c96235091b79b16add9"
+    },
+    {
       "name": "ps5-payload-manager",
       "filename": "pldmgr_v0.6.5.elf",
       "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
