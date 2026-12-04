@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:X-F1REBALL-X/HearBridge-PS5
 github:itsPLK/ps5-payload-manager
 github:EchoStretch/kstuff-ng
 github:igorwojda/ps5-disk-space-analyzer
