@@ -686,20 +686,20 @@
       "last_update": "2026-11-26",
       "version": "v1.15",
       "category": "Uncategorized",
-      "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
+      "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "icon_key": "3b53222d64c1e2a7e2c3561b750d8221c41e75d58d1b654ec9ddb1a487821406"
     },
     {
       "name": "wfm-7zip-helper",
-      "filename": "wfm-7zip-helper-v26.04-0.elf",
-      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.04-0/wfm-7zip-helper-v26.04-0.elf",
+      "filename": "wfm-7zip-helper-v26.06-0.elf",
+      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-0/wfm-7zip-helper-v26.06-0.elf",
       "source": "https://github.com/owendswang/wfm-7zip-helper/releases",
-      "source_direct": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.04-0/wfm-7zip-helper-v26.04-0.elf",
-      "description": "Added unrar from rarlab",
-      "last_update": "2026-10-22",
-      "version": "v26.04-0",
+      "source_direct": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-0/wfm-7zip-helper-v26.06-0.elf",
+      "description": "Update to v26.06",
+      "last_update": "2026-12-06",
+      "version": "v26.06-0",
       "category": "Uncategorized",
-      "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
+      "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
       "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
     },
     {
