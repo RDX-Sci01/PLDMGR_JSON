@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "Haul",
+      "filename": "haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.3.1/haul.elf",
+      "source": "https://github.com/Dang3rZone/Haul/releases",
+      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v0.3.1/haul.elf",
+      "description": "Haul v0.3.1",
+      "last_update": "2026-12-05",
+      "version": "v0.3.1",
+      "category": "Uncategorized",
+      "checksum": "4c99dd8b0741f8e62fa3eef7f9f28c866b10d433c93d0a2bfd56353dca0eb55c",
+      "icon_key": "39576f582978637bf18c4d46bfed32eeeb0fa4037250150214f4bda3aed0fd47"
+    },
+    {
       "name": "ESP32-S3-PS5-Audio-Sink.bin",
       "filename": "ESP32-S3-PS5-Audio-Sink.bin",
       "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/ESP32-S3-PS5-Audio-Sink.bin",
