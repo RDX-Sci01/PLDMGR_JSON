@@ -5,14 +5,14 @@
     {
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.1/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.2/haul.elf",
       "source": "https://github.com/Dang3rZone/Haul/releases",
-      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.1/haul.elf",
-      "description": "Haul v0.6.1",
+      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.2/haul.elf",
+      "description": "Haul v0.6.2",
       "last_update": "2026-12-08",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "category": "Uncategorized",
-      "checksum": "6a8308a70ab4fdf953a3172b7bcd30026ca797f5869fd7d23123371df48e429f",
+      "checksum": "6fd3bda3afa32e9c90400922cc8188778270c278311cc23bbb7cd700a65d1cd3",
       "icon_key": "39576f582978637bf18c4d46bfed32eeeb0fa4037250150214f4bda3aed0fd47"
     },
     {
@@ -704,15 +704,15 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.16.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.16/ps5upload-13.1.16.elf",
+      "filename": "ps5upload-13.1.17.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.17/ps5upload-13.1.17.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.16/ps5upload-13.1.16.elf",
-      "description": "v13.1.16",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.17/ps5upload-13.1.17.elf",
+      "description": "v13.1.17",
       "last_update": "2026-12-08",
-      "version": "v13.1.16",
+      "version": "v13.1.17",
       "category": "Uncategorized",
-      "checksum": "209362502fe3dc85ba5c64d83be0e75310b3bbab1b2b3fdf97a9f859eb6b5454",
+      "checksum": "449e393045f7ada883a78c19fd1596220159d0e4bf05f17e7502d6c25349d944",
       "icon_key": "485919645829456ac6e178bbe59b8d1e7956cdcf9a9c016bf5f48a99936ccf8d"
     },
     {
