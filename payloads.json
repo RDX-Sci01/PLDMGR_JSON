@@ -3,6 +3,45 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "nexHEN-PS4.bin",
+      "filename": "nexHEN-PS4.bin",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS4.bin",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS4.bin",
+      "description": "v1.05 RELEASE",
+      "last_update": "2026-12-09",
+      "version": "v1.05",
+      "category": "Uncategorized",
+      "checksum": "d871344be1fee78cf1318d1bf3b056080d3e19114a0626a44f4e63d57c8efd4f",
+      "icon_key": "e13d36df24a724cb760fe3650884294e5a79ad93fa11521627d71faadea640df"
+    },
+    {
+      "name": "nexHEN-PS4.elf",
+      "filename": "nexHEN-PS4.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS4.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS4.elf",
+      "description": "v1.05 RELEASE",
+      "last_update": "2026-12-09",
+      "version": "v1.05",
+      "category": "Uncategorized",
+      "checksum": "a09ad8efb46e2176e2625cd47f302c0f7ace45df0cb3acae9905cd450b0050d0",
+      "icon_key": "e13d36df24a724cb760fe3650884294e5a79ad93fa11521627d71faadea640df"
+    },
+    {
+      "name": "nexHEN-PS5.elf",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
+      "description": "v1.05 RELEASE",
+      "last_update": "2026-12-09",
+      "version": "v1.05",
+      "category": "Uncategorized",
+      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
+      "icon_key": "b588f2305faa1900db01a2a9bb7faa168ff2558cdc03b5c1bbb78ce6e3eb7ae0"
+    },
+    {
       "name": "Haul",
       "filename": "haul.elf",
       "url": "https://github.com/Dang3rZone/Haul/releases/download/v0.6.5/haul.elf",
