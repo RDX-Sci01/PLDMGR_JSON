@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "CALLiONE",
+      "filename": "CALLiONE-2.0.5.elf",
+      "url": "https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.5/CALLiONE-2.0.5.elf",
+      "source": "https://github.com/grimmtroll2285-dot/CALLiONE/releases",
+      "source_direct": "https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.5/CALLiONE-2.0.5.elf",
+      "description": "CALLiONE 2.0.5 · PS4Mount fix + L1/R1 navigation",
+      "last_update": "2026-12-16",
+      "version": "v2.0.5",
+      "category": "Uncategorized",
+      "checksum": "1fe399b171345fd69d205d51aa28609db75e94b646fcf281ba6b44ed0181e68b",
+      "icon_key": "8b1a87262a5ffe43d7d1f52052ea1584ebc7d5c0e9f8c1f75aad5a8e55971e98"
+    },
+    {
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
       "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
