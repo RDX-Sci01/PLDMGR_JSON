@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "kraken-mount",
+      "filename": "kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+      "description": "v0.5.1",
+      "last_update": "2026-12-14",
+      "version": "v0.5.1",
+      "category": "Uncategorized",
+      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+      "icon_key": "2d3aac6bf74cad50ac006ff966a2d9d0baf59f3a77407132ad38913eac2b820e"
+    },
+    {
       "name": "nexHEN-PS4.bin",
       "filename": "nexHEN-PS4.bin",
       "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS4.bin",
