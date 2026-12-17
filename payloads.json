@@ -70,14 +70,14 @@
     {
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.0.0/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.1.0/haul.elf",
       "source": "https://github.com/Dang3rZone/Haul/releases",
-      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v2.0.0/haul.elf",
-      "description": "Haul v2.0.0",
-      "last_update": "2026-12-16",
-      "version": "v2.0.0",
+      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v2.1.0/haul.elf",
+      "description": "Haul v2.1.0",
+      "last_update": "2026-12-17",
+      "version": "v2.1.0",
       "category": "Uncategorized",
-      "checksum": "267a0c7a05d2f7ceb59ba20c4604e3cbe18250b430dfce3d0bbf9b69e480260d",
+      "checksum": "ff4b93f62d4c9110a1ee638eae973f05a7ecf6cdc3a97a78809573577c815ad1",
       "icon_key": "39576f582978637bf18c4d46bfed32eeeb0fa4037250150214f4bda3aed0fd47"
     },
     {
