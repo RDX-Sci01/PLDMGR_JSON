@@ -52,7 +52,7 @@ github:itsPLK/pldmgr
 github:itsPLK/PS5-Lapy-JB-Daemon
 github:itsPLK/ps5-webkit-autoloader
 github:notmaj0r/CheatRunner
-github:OpenSourcereR-dev/ps5debug-NG
+github:Pharaoh2k/ps5debug-NG
 github:owendswang/ps5-web-file-manager
 github:owendswang/wfm-7zip-helper
 github:phantomptr/ps5upload
