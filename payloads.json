@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5-account-tools",
+      "filename": "ps5-account-tools-v1.3.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "source": "https://github.com/MangoScango/ps5-account-tools/releases",
+      "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "description": "v1.3",
+      "last_update": "2026-12-19",
+      "version": "v1.3",
+      "category": "Uncategorized",
+      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
+      "icon_key": "a24cd029f85c62b36a5655fc32cfe406effaca55aed7ba4cf998a9434b807abe"
+    },
+    {
       "name": "CALLiONE",
       "filename": "CALLiONE-2.0.5.elf",
       "url": "https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.5/CALLiONE-2.0.5.elf",
