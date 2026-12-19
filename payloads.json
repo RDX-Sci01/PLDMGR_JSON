@@ -666,14 +666,14 @@
     {
       "name": "BFpilot",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
       "source": "https://github.com/ItsBlurf/BFpilot/releases",
-      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.4.4/bfpilot.elf",
-      "description": "BFpilot v0.4.4",
-      "last_update": "2026-08-11",
-      "version": "v0.4.4",
+      "source_direct": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
+      "description": "BFpilot 0.5.0",
+      "last_update": "2026-12-19",
+      "version": "v0.5.0",
       "category": "Uncategorized",
-      "checksum": "5a8237630260026ad054d71fbbe661e433ac9ffa2cb4eea2785769c1eb7ee1c1",
+      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
       "icon_key": "dd603f646b4908fc8652194ff3c96ea3ac815f3634f8b49624463b2e7b2585f5"
     },
     {
@@ -782,15 +782,15 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.45.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
+      "filename": "ps5upload-13.1.46.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/ps5upload-13.1.46.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.45/ps5upload-13.1.45.elf",
-      "description": "v13.1.45",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.46/ps5upload-13.1.46.elf",
+      "description": "v13.1.46",
       "last_update": "2026-12-19",
-      "version": "v13.1.45",
+      "version": "v13.1.46",
       "category": "Uncategorized",
-      "checksum": "4d97df6fd17574ffb8fc233d68a2e8d05b510b2cf4a2664be535dba6b6c80a0d",
+      "checksum": "2d555c400bf95a1ed1d6f73557d3971a78a0464fe93a9eb83876b733adb0726c",
       "icon_key": "485919645829456ac6e178bbe59b8d1e7956cdcf9a9c016bf5f48a99936ccf8d"
     },
     {
