@@ -83,14 +83,14 @@
     {
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.2.0/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.3.0/haul.elf",
       "source": "https://github.com/Dang3rZone/Haul/releases",
-      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v2.2.0/haul.elf",
-      "description": "Haul v2.2.0",
-      "last_update": "2026-12-18",
-      "version": "v2.2.0",
+      "source_direct": "https://github.com/Dang3rZone/Haul/releases/download/v2.3.0/haul.elf",
+      "description": "Haul v2.3.0",
+      "last_update": "2026-12-20",
+      "version": "v2.3.0",
       "category": "Uncategorized",
-      "checksum": "aa837ed8d858195e9b332586112d519e167bea6f9d93d467ab6f9e96556dfe09",
+      "checksum": "d674a0ce6b1eb0694447a8f089398c598e0f0c7a28c7e862d4c41cc70528a612",
       "icon_key": "39576f582978637bf18c4d46bfed32eeeb0fa4037250150214f4bda3aed0fd47"
     },
     {
@@ -782,15 +782,15 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.48.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.48/ps5upload-13.1.48.elf",
+      "filename": "ps5upload-13.1.49.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.48/ps5upload-13.1.48.elf",
-      "description": "v13.1.48",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
+      "description": "v13.1.49",
       "last_update": "2026-12-20",
-      "version": "v13.1.48",
+      "version": "v13.1.49",
       "category": "Uncategorized",
-      "checksum": "9f245e8e4cbccb9ee4fa89b6567a95e4fd739779dba3d1e4da7db0795b50af9c",
+      "checksum": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f",
       "icon_key": "485919645829456ac6e178bbe59b8d1e7956cdcf9a9c016bf5f48a99936ccf8d"
     },
     {
