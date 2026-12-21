@@ -290,15 +290,15 @@
     },
     {
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.17.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
+      "filename": "patchdl_0.3.18.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
-      "description": "PatchDL 0.3.17",
-      "last_update": "2026-12-15",
-      "version": "v0.3.17",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+      "description": "PatchDL 0.3.18",
+      "last_update": "2026-12-21",
+      "version": "v0.3.18",
       "category": "Uncategorized",
-      "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
+      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
       "icon_key": "f7106cef58de2cfa2acc8d9ded7f1f47c7ac659d31e32835fb8cd28865327739"
     },
     {
