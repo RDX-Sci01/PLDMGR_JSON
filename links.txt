@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:HSgod/WelcomeHub
 github:MangoScango/ps5-account-tools
 github:grimmtroll2285-dot/CALLiONE
 github:quer3q/kraken-mount
