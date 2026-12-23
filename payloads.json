@@ -627,14 +627,14 @@
     {
       "name": "ShadowMountPlus",
       "filename": "shadowmountplus.elf",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
       "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
-      "description": "ShadowMountPlus 1.7beta12",
-      "last_update": "2026-11-08",
-      "version": "1.7beta12",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
+      "description": "ShadowMountPlus 1.7beta13b",
+      "last_update": "2026-12-23",
+      "version": "1.17beta13b",
       "category": "Uncategorized",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "icon_key": "e117a0e0d4e010775088319dac20c69ef79d1371643313688bd79b7e59995e3d"
     },
     {
