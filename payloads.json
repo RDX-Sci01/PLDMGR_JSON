@@ -316,15 +316,15 @@
     },
     {
       "name": "WelcomeHubActivator",
-      "filename": "WelcomeHubActivator-v1.2.0.elf",
-      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
+      "filename": "WelcomeHubActivator-v1.3.0.elf",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
       "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
-      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
-      "description": "v1.2.0",
-      "last_update": "2026-10-23",
-      "version": "v1.2.0",
+      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+      "description": "v1.3.0",
+      "last_update": "2026-12-23",
+      "version": "v1.3.0",
       "category": "Uncategorized",
-      "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
+      "checksum": "2f2c2ba2a66c3a254962acdc74128ae705ad4030feb0a273ef91c9469e10b2d4",
       "icon_key": "4ad96fdb0a3f15bc6f3edda217d82f721ba885f5510503059dc67ff625ba2a51"
     },
     {
