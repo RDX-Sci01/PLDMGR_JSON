@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "PlayTime",
+      "filename": "PlayTime-v1.0.0.elf",
+      "url": "https://github.com/ghost1372/PlayTime/releases/download/v1.0.0/PlayTime-v1.0.0.elf",
+      "source": "https://github.com/ghost1372/PlayTime/releases",
+      "source_direct": "https://github.com/ghost1372/PlayTime/releases/download/v1.0.0/PlayTime-v1.0.0.elf",
+      "description": "v1.0.0",
+      "last_update": "2026-10-23",
+      "version": "v1.0.0",
+      "category": "Uncategorized",
+      "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
+      "icon_key": "fec78cac47be713ee40272adc184901f644186f26995697bd920aaaaf40d4678"
+    },
+    {
       "name": "ps5-dualsense-overlay",
       "filename": "ps5-dualsense-overlay-v1.0.1.elf",
       "url": "https://github.com/erickdavestech/ps5-dualsense-overlay/releases/download/v1.0.1/ps5-dualsense-overlay-v1.0.1.elf",
