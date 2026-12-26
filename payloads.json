@@ -286,7 +286,7 @@
       "version": "v0.4.1",
       "category": "Uncategorized",
       "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "icon_key": "aab1b0367efc9b22e214d7535700b284a03d9cdd8c3e2194cd61db5d73631be7"
+      "icon_key": "9de6c2520b05563fc6763e17bb396d315a25c23d2f89832e5a7cb2d94deadb18"
     },
     {
       "name": "y2jb-update-blocker",
@@ -325,7 +325,7 @@
       "version": "v0.8.0",
       "category": "Uncategorized",
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
-      "icon_key": "d8705e78ec2448ffabb57da1f1f3a152d0412ff0b54c2b9c3d25c4102d2b08d4"
+      "icon_key": "090a3060c9b0ac2419c5de653ed03a81f10ed773b4d829cb0c10c8798a56f9a6"
     },
     {
       "name": "ps5-patchdl",
@@ -713,7 +713,7 @@
       "version": "v0.5.1",
       "category": "Uncategorized",
       "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
-      "icon_key": "081001cda514f868b2ffaac05a7694eeb526205e7e8df4856ba455b753a0e02f"
+      "icon_key": "dd603f646b4908fc8652194ff3c96ea3ac815f3634f8b49624463b2e7b2585f5"
     },
     {
       "name": "pldmgr",
@@ -791,7 +791,7 @@
       "version": "v1.18",
       "category": "Uncategorized",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
+      "icon_key": "b7415d7cda44ab60e7fa5c882268ac5d497e25141802f79d4504a73a76c1588d"
     },
     {
       "name": "wfm-7zip-helper.elf",
@@ -804,7 +804,7 @@
       "version": "v1.18",
       "category": "Uncategorized",
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
-      "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
+      "icon_key": "3b53222d64c1e2a7e2c3561b750d8221c41e75d58d1b654ec9ddb1a487821406"
     },
     {
       "name": "wfm-7zip-helper",
@@ -821,15 +821,15 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.7.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/ps5upload-14.0.7.elf",
+      "filename": "ps5upload-14.0.8.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.7/ps5upload-14.0.7.elf",
-      "description": "v14.0.7",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf",
+      "description": "v14.0.8",
       "last_update": "2026-12-26",
-      "version": "v14.0.7",
+      "version": "v14.0.8",
       "category": "Uncategorized",
-      "checksum": "183ecf3fb89481e7515df7091484167c2154007043b1bac59e4f1faae41f2038",
+      "checksum": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d",
       "icon_key": "485919645829456ac6e178bbe59b8d1e7956cdcf9a9c016bf5f48a99936ccf8d"
     },
     {
