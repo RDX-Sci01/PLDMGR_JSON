@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:ghost1372/PlayTime
 github:erickdavestech/ps5-dualsense-overlay
 github:earthonion/np-fake-signin
 github:Edigax/PS5-LiteJB
