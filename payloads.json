@@ -3,6 +3,32 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "np-fake-signin-ps4.elf",
+      "filename": "np-fake-signin-ps4.elf",
+      "url": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps4.elf",
+      "source": "https://github.com/earthonion/np-fake-signin/releases",
+      "source_direct": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps4.elf",
+      "description": "NP Fake Signin v1.5",
+      "last_update": "2026-12-25",
+      "version": "v1.5",
+      "category": "Uncategorized",
+      "checksum": "dc3c366b385de2268e15465c441ef2cb5fa1731deca4c6587ff726c7d6b77739",
+      "icon_key": "5b97dd62fe90789eb54322e8d6b7fb238c68b49b671d6e7ff50434b0c60628d6"
+    },
+    {
+      "name": "np-fake-signin-ps5.elf",
+      "filename": "np-fake-signin-ps5.elf",
+      "url": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps5.elf",
+      "source": "https://github.com/earthonion/np-fake-signin/releases",
+      "source_direct": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps5.elf",
+      "description": "NP Fake Signin v1.5",
+      "last_update": "2026-12-25",
+      "version": "v1.5",
+      "category": "Uncategorized",
+      "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
+      "icon_key": "5b97dd62fe90789eb54322e8d6b7fb238c68b49b671d6e7ff50434b0c60628d6"
+    },
+    {
       "name": "PS5-LiteJB",
       "filename": "PS5_LiteJB_v1.0.3.elf",
       "url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.3/PS5_LiteJB_v1.0.3.elf",
