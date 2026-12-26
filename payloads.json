@@ -325,19 +325,19 @@
       "version": "v0.8.0",
       "category": "Uncategorized",
       "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
-      "icon_key": "090a3060c9b0ac2419c5de653ed03a81f10ed773b4d829cb0c10c8798a56f9a6"
+      "icon_key": "d8705e78ec2448ffabb57da1f1f3a152d0412ff0b54c2b9c3d25c4102d2b08d4"
     },
     {
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.18.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+      "filename": "patchdl_0.3.19.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl/releases",
-      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
-      "description": "PatchDL 0.3.18",
-      "last_update": "2026-12-21",
-      "version": "v0.3.18",
+      "source_direct": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
+      "description": "PatchDL 0.3.19",
+      "last_update": "2026-12-26",
+      "version": "v0.3.19",
       "category": "Uncategorized",
-      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
+      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
       "icon_key": "f7106cef58de2cfa2acc8d9ded7f1f47c7ac659d31e32835fb8cd28865327739"
     },
     {
@@ -791,7 +791,7 @@
       "version": "v1.18",
       "category": "Uncategorized",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "icon_key": "b7415d7cda44ab60e7fa5c882268ac5d497e25141802f79d4504a73a76c1588d"
+      "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
     },
     {
       "name": "wfm-7zip-helper.elf",
@@ -804,7 +804,7 @@
       "version": "v1.18",
       "category": "Uncategorized",
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
-      "icon_key": "3b53222d64c1e2a7e2c3561b750d8221c41e75d58d1b654ec9ddb1a487821406"
+      "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
     },
     {
       "name": "wfm-7zip-helper",
