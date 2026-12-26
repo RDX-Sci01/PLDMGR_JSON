@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:manchildtechnologies-ui/PS5-REBORN
 github:earthonion/np-fake-signin
 github:Edigax/PS5-LiteJB
 github:lazyboy6791/PS5HomeScreenManager
