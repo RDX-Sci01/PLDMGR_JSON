@@ -286,7 +286,7 @@
       "version": "v0.4.1",
       "category": "Uncategorized",
       "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "icon_key": "9de6c2520b05563fc6763e17bb396d315a25c23d2f89832e5a7cb2d94deadb18"
+      "icon_key": "aab1b0367efc9b22e214d7535700b284a03d9cdd8c3e2194cd61db5d73631be7"
     },
     {
       "name": "y2jb-update-blocker",
@@ -342,15 +342,15 @@
     },
     {
       "name": "WelcomeHubActivator",
-      "filename": "WelcomeHubActivator-v1.3.0.elf",
-      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+      "filename": "WelcomeHubActivator-v1.4.0.elf",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.4.0/WelcomeHubActivator-v1.4.0.elf",
       "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
-      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
-      "description": "v1.3.0",
-      "last_update": "2026-12-23",
-      "version": "v1.3.0",
+      "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.4.0/WelcomeHubActivator-v1.4.0.elf",
+      "description": "v1.4.0",
+      "last_update": "2026-12-26",
+      "version": "v1.4.0",
       "category": "Uncategorized",
-      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+      "checksum": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
       "icon_key": "4ad96fdb0a3f15bc6f3edda217d82f721ba885f5510503059dc67ff625ba2a51"
     },
     {
@@ -713,7 +713,7 @@
       "version": "v0.5.1",
       "category": "Uncategorized",
       "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
-      "icon_key": "dd603f646b4908fc8652194ff3c96ea3ac815f3634f8b49624463b2e7b2585f5"
+      "icon_key": "081001cda514f868b2ffaac05a7694eeb526205e7e8df4856ba455b753a0e02f"
     },
     {
       "name": "pldmgr",
