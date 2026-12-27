@@ -18,28 +18,28 @@
     {
       "name": "ytune-app.elf",
       "filename": "ytune-app.elf",
-      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
+      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.2/ytune-app.elf",
       "source": "https://github.com/Tonitsu-oss/YTune/releases",
-      "source_direct": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
-      "description": "YTune v0.2.0",
-      "last_update": "2026-12-26",
-      "version": "v0.2.0",
+      "source_direct": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.2/ytune-app.elf",
+      "description": "YTune v0.3.2",
+      "last_update": "2026-12-27",
+      "version": "v0.3.2",
       "category": "Uncategorized",
-      "checksum": "9e895679b2d53d9f42d0d7d7cc449d2ed745bf6732964e17a442bdaf9a4ef958",
+      "checksum": "c901c58d0c9e8e3e403ce3439af546969589b1afb9e26a7dd0f351ec6a026064",
       "icon_key": "cf2b53f8f3c8e5f7b6225a95a18eea556679d8f2bf6c89e233a97d83618496b7"
     },
     {
-      "name": "ytune-card.elf",
-      "filename": "ytune-card.elf",
-      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-card.elf",
+      "name": "ytune-menu.elf",
+      "filename": "ytune-menu.elf",
+      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.2/ytune-menu.elf",
       "source": "https://github.com/Tonitsu-oss/YTune/releases",
-      "source_direct": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-card.elf",
-      "description": "YTune v0.2.0",
-      "last_update": "2026-12-26",
-      "version": "v0.2.0",
+      "source_direct": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.2/ytune-menu.elf",
+      "description": "YTune v0.3.2",
+      "last_update": "2026-12-27",
+      "version": "v0.3.2",
       "category": "Uncategorized",
-      "checksum": "bfafc846cd20a7ca2b7a4d03ec6b04a52780d46913fd8a9327d4bdb837168d32",
-      "icon_key": "c8d4ac24023961ea7b2fdafcc12d77858e65a4a787cc5d9fe6b8628dc681f63e"
+      "checksum": "60d406bb5c48b97c69f8be7711f53c63713a08bda3f448166b50fccf4309764a",
+      "icon_key": "b374847cf7fb93a3d4ceeb62dc95c1f6abfeb98372e5b9fa8a1303b5731ccd53"
     },
     {
       "name": "ps5-spotify-card",
@@ -403,7 +403,7 @@
       "version": "v0.4.2",
       "category": "Uncategorized",
       "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
-      "icon_key": "9de6c2520b05563fc6763e17bb396d315a25c23d2f89832e5a7cb2d94deadb18"
+      "icon_key": "aab1b0367efc9b22e214d7535700b284a03d9cdd8c3e2194cd61db5d73631be7"
     },
     {
       "name": "y2jb-update-blocker",
@@ -830,7 +830,7 @@
       "version": "v0.5.2",
       "category": "Uncategorized",
       "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
-      "icon_key": "dd603f646b4908fc8652194ff3c96ea3ac815f3634f8b49624463b2e7b2585f5"
+      "icon_key": "081001cda514f868b2ffaac05a7694eeb526205e7e8df4856ba455b753a0e02f"
     },
     {
       "name": "pldmgr",
@@ -908,7 +908,7 @@
       "version": "v1.18",
       "category": "Uncategorized",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "icon_key": "b7415d7cda44ab60e7fa5c882268ac5d497e25141802f79d4504a73a76c1588d"
+      "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
     },
     {
       "name": "wfm-7zip-helper.elf",
@@ -938,15 +938,15 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.10.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
+      "filename": "ps5upload-14.0.11.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
-      "description": "v14.0.10",
-      "last_update": "2026-12-26",
-      "version": "v14.0.10",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
+      "description": "v14.0.11",
+      "last_update": "2026-12-27",
+      "version": "v14.0.11",
       "category": "Uncategorized",
-      "checksum": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b",
+      "checksum": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa",
       "icon_key": "485919645829456ac6e178bbe59b8d1e7956cdcf9a9c016bf5f48a99936ccf8d"
     },
     {
