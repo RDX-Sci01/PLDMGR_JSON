@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "Kacpers-PS5-Account-Activator",
+      "filename": "AIO-Activator.elf",
+      "url": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.1.2-14.23/AIO-Activator.elf",
+      "source": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases",
+      "source_direct": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.1.2-14.23/AIO-Activator.elf",
+      "description": "Kacper's PS5 Account Activator v2.1.2-14.23 (PS5 14.23-14.42)",
+      "last_update": "2026-12-24",
+      "version": "v2.1.2-14.23",
+      "category": "Uncategorized",
+      "checksum": "f0a87e40486e33ef23d738438dc7771081821278bab6807c142d036d42d4dee7",
+      "icon_key": "ef1fadd3461d3e10f169d92d93b1e6252bb7faed8eb474d00e581e4133ea76f7"
+    },
+    {
       "name": "ytune-app.elf",
       "filename": "ytune-app.elf",
       "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
