@@ -174,14 +174,14 @@
     {
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
-      "description": "v0.6.3",
-      "last_update": "2026-12-25",
-      "version": "v0.6.3",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "description": "v0.6.4",
+      "last_update": "2026-12-27",
+      "version": "v0.6.4",
       "category": "Uncategorized",
-      "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
+      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
       "icon_key": "2d3aac6bf74cad50ac006ff966a2d9d0baf59f3a77407132ad38913eac2b820e"
     },
     {
@@ -403,7 +403,7 @@
       "version": "v0.4.2",
       "category": "Uncategorized",
       "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
-      "icon_key": "aab1b0367efc9b22e214d7535700b284a03d9cdd8c3e2194cd61db5d73631be7"
+      "icon_key": "9de6c2520b05563fc6763e17bb396d315a25c23d2f89832e5a7cb2d94deadb18"
     },
     {
       "name": "y2jb-update-blocker",
@@ -830,7 +830,7 @@
       "version": "v0.5.2",
       "category": "Uncategorized",
       "checksum": "de742a41ce2ead97e3648345e77fcffe9860aeb9b28e6cd1102eabd5513058cf",
-      "icon_key": "081001cda514f868b2ffaac05a7694eeb526205e7e8df4856ba455b753a0e02f"
+      "icon_key": "dd603f646b4908fc8652194ff3c96ea3ac815f3634f8b49624463b2e7b2585f5"
     },
     {
       "name": "pldmgr",
@@ -908,7 +908,7 @@
       "version": "v1.18",
       "category": "Uncategorized",
       "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
+      "icon_key": "b7415d7cda44ab60e7fa5c882268ac5d497e25141802f79d4504a73a76c1588d"
     },
     {
       "name": "wfm-7zip-helper.elf",
