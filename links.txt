@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:elripalda/RecompLauncher
 github:Tonitsu-oss/YTune
 github:Maksio2019/ps5-spotify-card
 github:ghost1372/PlayTime
