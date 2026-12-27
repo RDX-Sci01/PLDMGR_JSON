@@ -3,6 +3,45 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ytune-app.elf",
+      "filename": "ytune-app.elf",
+      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
+      "source": "https://github.com/Tonitsu-oss/YTune/releases",
+      "source_direct": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
+      "description": "YTune v0.2.0",
+      "last_update": "2026-12-26",
+      "version": "v0.2.0",
+      "category": "Uncategorized",
+      "checksum": "9e895679b2d53d9f42d0d7d7cc449d2ed745bf6732964e17a442bdaf9a4ef958",
+      "icon_key": "cf2b53f8f3c8e5f7b6225a95a18eea556679d8f2bf6c89e233a97d83618496b7"
+    },
+    {
+      "name": "ytune-card.elf",
+      "filename": "ytune-card.elf",
+      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-card.elf",
+      "source": "https://github.com/Tonitsu-oss/YTune/releases",
+      "source_direct": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-card.elf",
+      "description": "YTune v0.2.0",
+      "last_update": "2026-12-26",
+      "version": "v0.2.0",
+      "category": "Uncategorized",
+      "checksum": "bfafc846cd20a7ca2b7a4d03ec6b04a52780d46913fd8a9327d4bdb837168d32",
+      "icon_key": "c8d4ac24023961ea7b2fdafcc12d77858e65a4a787cc5d9fe6b8628dc681f63e"
+    },
+    {
+      "name": "ps5-spotify-card",
+      "filename": "spotify-card.elf",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.4.0/spotify-card.elf",
+      "source": "https://github.com/Maksio2019/ps5-spotify-card/releases",
+      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.4.0/spotify-card.elf",
+      "description": "v0.4.0",
+      "last_update": "2026-12-26",
+      "version": "v0.4.0",
+      "category": "Uncategorized",
+      "checksum": "8f55bf3e5eda71441d3e4f150fad01ead0f256076b6a7d9a05b4f751af5814be",
+      "icon_key": "732946d0bd762ae32499d24bbfe753d57c3ba6be0678ff3bbcc381f92f5e990a"
+    },
+    {
       "name": "PlayTime",
       "filename": "PlayTime-v1.0.0.elf",
       "url": "https://github.com/ghost1372/PlayTime/releases/download/v1.0.0/PlayTime-v1.0.0.elf",
@@ -822,14 +861,14 @@
     {
       "name": "CheatRunner",
       "filename": "CheatRunner.elf",
-      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
       "source": "https://github.com/notmaj0r/CheatRunner/releases",
-      "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
-      "description": "v0.18.1",
-      "last_update": "2026-11-03",
-      "version": "v0.18.1",
+      "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
+      "description": "v0.18.2",
+      "last_update": "2026-12-27",
+      "version": "v0.18.2",
       "category": "Uncategorized",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
       "icon_key": "f5645fe7872b4e33a3e403b6a55e6288a12490d79a8bbe8f542c7ffc3a21c54c"
     },
     {
