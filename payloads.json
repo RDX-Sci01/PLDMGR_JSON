@@ -486,14 +486,14 @@
     {
       "name": "ProsperoMgr",
       "filename": "ProsperoMgr.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
       "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
-      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-      "description": "v1.2.1",
-      "last_update": "2026-11-15",
-      "version": "v1.2.1",
+      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
+      "description": "v1.2.2",
+      "last_update": "2026-12-27",
+      "version": "v1.2.2",
       "category": "Uncategorized",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "icon_key": "a2ca17ecb8f4c56428b98c6f799f4f3e48d2a0dde40aa0d047396956686b65c9"
     },
     {
