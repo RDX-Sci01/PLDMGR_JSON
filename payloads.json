@@ -3,6 +3,32 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "Store_Autoloader_Restore.elf",
+      "filename": "Store_Autoloader_Restore.elf",
+      "url": "https://github.com/natkokrasevac/store-autoloader/releases/download/v0.9.1/Store_Autoloader_Restore.elf",
+      "source": "https://github.com/natkokrasevac/store-autoloader/releases",
+      "source_direct": "https://github.com/natkokrasevac/store-autoloader/releases/download/v0.9.1/Store_Autoloader_Restore.elf",
+      "description": "Store Autoloader v0.9.1",
+      "last_update": "2026-12-28",
+      "version": "v0.9.1",
+      "category": "Uncategorized",
+      "checksum": "004c452b1e7a420d00433d7139a3888f4f1be653749f2dd31fbe178403beb653",
+      "icon_key": "0531817a0650576ead1e28a0dbe7ad590e48ae25583deaac86720e01d596655c"
+    },
+    {
+      "name": "Store_Autoloader_v0.9.1.elf",
+      "filename": "Store_Autoloader_v0.9.1.elf",
+      "url": "https://github.com/natkokrasevac/store-autoloader/releases/download/v0.9.1/Store_Autoloader_v0.9.1.elf",
+      "source": "https://github.com/natkokrasevac/store-autoloader/releases",
+      "source_direct": "https://github.com/natkokrasevac/store-autoloader/releases/download/v0.9.1/Store_Autoloader_v0.9.1.elf",
+      "description": "Store Autoloader v0.9.1",
+      "last_update": "2026-12-28",
+      "version": "v0.9.1",
+      "category": "Uncategorized",
+      "checksum": "4ae2d9f450039deadea888d30ca34f893c32618019a08b4ebceb61a51af8fb78",
+      "icon_key": "0531817a0650576ead1e28a0dbe7ad590e48ae25583deaac86720e01d596655c"
+    },
+    {
       "name": "Kacpers-PS5-Account-Activator",
       "filename": "AIO-Activator.elf",
       "url": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.2.0-14.xx/AIO-Activator.elf",
