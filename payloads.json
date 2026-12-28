@@ -5,14 +5,14 @@
     {
       "name": "Kacpers-PS5-Account-Activator",
       "filename": "AIO-Activator.elf",
-      "url": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.1.2-14.23/AIO-Activator.elf",
+      "url": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.2.0-14.xx/AIO-Activator.elf",
       "source": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases",
-      "source_direct": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.1.2-14.23/AIO-Activator.elf",
-      "description": "Kacper's PS5 Account Activator v2.1.2-14.23 (PS5 14.23-14.42)",
-      "last_update": "2026-12-24",
-      "version": "v2.1.2-14.23",
+      "source_direct": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.2.0-14.xx/AIO-Activator.elf",
+      "description": "Kacper's PS5 Account Activator v2.2.0-14.xx (PS5 14.xx)",
+      "last_update": "2026-12-28",
+      "version": "v2.2.0-14.xx",
       "category": "Uncategorized",
-      "checksum": "f0a87e40486e33ef23d738438dc7771081821278bab6807c142d036d42d4dee7",
+      "checksum": "5f325eab0167757ed85f38837d016158fd94c754f7879e47d01bc9f61abc20c0",
       "icon_key": "ef1fadd3461d3e10f169d92d93b1e6252bb7faed8eb474d00e581e4133ea76f7"
     },
     {
