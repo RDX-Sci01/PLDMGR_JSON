@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5-payload-manager",
+      "filename": "pldmgr-ng_v0.7.8.elf",
+      "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.8/pldmgr-ng_v0.7.8.elf",
+      "source": "https://github.com/corgan2222/ps5-payload-manager/releases",
+      "source_direct": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.8/pldmgr-ng_v0.7.8.elf",
+      "description": "Payload Manager NG v0.7.8",
+      "last_update": "2026-12-11",
+      "version": "v0.7.8",
+      "category": "Uncategorized",
+      "checksum": "51d2048c2cb21637759525e18423a967e1aaea33f39a04b8b816dc6201c3ed80",
+      "icon_key": "6283134d56a171df338fa515d391966a1c8b9dd1a92c21d29dfcf6bfa80bb2c3"
+    },
+    {
       "name": "Store_Autoloader_Restore.elf",
       "filename": "Store_Autoloader_Restore.elf",
       "url": "https://github.com/natkokrasevac/store-autoloader/releases/download/v0.9.1/Store_Autoloader_Restore.elf",
@@ -468,7 +481,7 @@
       "version": "v0.8.1",
       "category": "Uncategorized",
       "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
-      "icon_key": "090a3060c9b0ac2419c5de653ed03a81f10ed773b4d829cb0c10c8798a56f9a6"
+      "icon_key": "d8705e78ec2448ffabb57da1f1f3a152d0412ff0b54c2b9c3d25c4102d2b08d4"
     },
     {
       "name": "ps5-patchdl",
