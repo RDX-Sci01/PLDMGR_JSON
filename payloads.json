@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "elf-launcher",
+      "filename": "elf-launcher.elf",
+      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.8/elf-launcher.elf",
+      "source": "https://github.com/X-F1REBALL-X/elf-launcher/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.8/elf-launcher.elf",
+      "description": "Elf Launcher 2.1.8",
+      "last_update": "2026-12-25",
+      "version": "v2.1.8",
+      "category": "Uncategorized",
+      "checksum": "ff8baba9c4015418a365c8bef34c3ffd59a4102275a960b3744ee730ef418c61",
+      "icon_key": "7dd3e8c31d685562f4c6a7115d8a37de651b7d29400754ab776e001855675ff8"
+    },
+    {
       "name": "ps5-payload-manager",
       "filename": "pldmgr-ng_v0.7.8.elf",
       "url": "https://github.com/corgan2222/ps5-payload-manager/releases/download/v0.7.8/pldmgr-ng_v0.7.8.elf",
@@ -481,7 +494,7 @@
       "version": "v0.8.1",
       "category": "Uncategorized",
       "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
-      "icon_key": "d8705e78ec2448ffabb57da1f1f3a152d0412ff0b54c2b9c3d25c4102d2b08d4"
+      "icon_key": "090a3060c9b0ac2419c5de653ed03a81f10ed773b4d829cb0c10c8798a56f9a6"
     },
     {
       "name": "ps5-patchdl",
