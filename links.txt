@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:prastegar/netblocker
 github:KacperFR/Kacpers-PS5-Account-Activator
 github:elripalda/RecompLauncher
 github:Tonitsu-oss/YTune
