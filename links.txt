@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:corgan2222/ps5-payload-manager
 github:natkokrasevac/store-autoloader
 github:realLesiedd/FileDen/
 github:prastegar/netblocker
