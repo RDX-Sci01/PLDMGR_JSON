@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5-playtime-tracker",
+      "filename": "gowithme.club_v1.6.1.elf",
+      "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.1/gowithme.club_v1.6.1.elf",
+      "source": "https://github.com/gowithme-club/ps5-playtime-tracker/releases",
+      "source_direct": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.1/gowithme.club_v1.6.1.elf",
+      "description": "PS5 Playtime Tracker 1.6.1",
+      "last_update": "2026-12-23",
+      "version": "v1.6.1",
+      "category": "Uncategorized",
+      "checksum": "e79de09de9911680932c90ede56c2c5a652b69c07f8c3f6dd73a62bc27dec1dc",
+      "icon_key": "1460a569f796373010c40239a9b94b2fb1641b61d3d69f2e892551616a253e84"
+    },
+    {
       "name": "elf-launcher",
       "filename": "elf-launcher.elf",
       "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.8/elf-launcher.elf",
