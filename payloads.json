@@ -3,6 +3,58 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5-heatline",
+      "filename": "heatline.elf",
+      "url": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases/download/v0.1.1/heatline.elf",
+      "source": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases",
+      "source_direct": "https://github.com/JunMoXiaoQiu/ps5-heatline/releases/download/v0.1.1/heatline.elf",
+      "description": "Heatline v0.1.1",
+      "last_update": "2026-11-18",
+      "version": "v0.1.1",
+      "category": "Uncategorized",
+      "checksum": "200c215e28ac98e544d81032fbb31b3717762abc9691cc9f12067412ae461d09",
+      "icon_key": "f0f6ce1cbaf98b1c6503c29f364b4f3cc77efad9cae61996a0f2b017c3402eda"
+    },
+    {
+      "name": "ps5-unicontroller",
+      "filename": "unicontroller.elf",
+      "url": "https://github.com/tiancheng91/ps5-unicontroller/releases/download/v0.2.0/unicontroller.elf",
+      "source": "https://github.com/tiancheng91/ps5-unicontroller/releases",
+      "source_direct": "https://github.com/tiancheng91/ps5-unicontroller/releases/download/v0.2.0/unicontroller.elf",
+      "description": "UniController for PS5 v0.2.0",
+      "last_update": "2026-11-22",
+      "version": "v0.2.0",
+      "category": "Uncategorized",
+      "checksum": "433d9073dbb6ebbe4203fcef970cc00195ead6977db47450256b2cfb5e603f4f",
+      "icon_key": "75c77bc24d3b9c10b15b368c13708bb6e5b606cb32555892f2261161fd19c1dd"
+    },
+    {
+      "name": "PS5-NTFS-BROWSER",
+      "filename": "ntfs-browser.elf",
+      "url": "https://github.com/abcde6543/PS5-NTFS-BROWSER/releases/download/v1.4.0/ntfs-browser.elf",
+      "source": "https://github.com/abcde6543/PS5-NTFS-BROWSER/releases",
+      "source_direct": "https://github.com/abcde6543/PS5-NTFS-BROWSER/releases/download/v1.4.0/ntfs-browser.elf",
+      "description": "NTFS Browser v1.4.0",
+      "last_update": "2026-11-22",
+      "version": "v1.4.0",
+      "category": "Uncategorized",
+      "checksum": "e2e0b1f6b3501edf703a25fdafb0b08b3e1b9568de11c581a42b1fc953d35fb0",
+      "icon_key": "837d07f011b7741c192ebd6db18c7c64cf2b6ef9b33cbd5d7b49e14f36be385e"
+    },
+    {
+      "name": "App-Title",
+      "filename": "App_Title_v0.2.17.elf",
+      "url": "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.elf",
+      "source": "https://github.com/porhe911/App-Title/releases",
+      "source_direct": "https://github.com/porhe911/App-Title/releases/download/v0.2.17/App_Title_v0.2.17.elf",
+      "description": "App Title v0.2.17",
+      "last_update": "2026-11-25",
+      "version": "v0.2.17",
+      "category": "Uncategorized",
+      "checksum": "b16392c6f53398f053bddf01026bde723aff46fe285e7ca616a819de4dc2f7cf",
+      "icon_key": "58cbb2f270bdeaaca0a484af2166729a4ba2004bd08b49f659683f1dd05efae6"
+    },
+    {
       "name": "ps5-tailscale",
       "filename": "tailscale-0.7.6.elf",
       "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
