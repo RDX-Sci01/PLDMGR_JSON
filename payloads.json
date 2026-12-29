@@ -597,7 +597,7 @@
       "last_update": "2026-12-28",
       "version": "v0.9.1",
       "category": "Uncategorized",
-      "checksum": "4ae2d9f450039deadea888d30ca34f893c32618019a08b4ebceb61a51af8fb78",
+      "checksum": "0c7ac61594ae3f9fb161d137b38c04e3be7669fca0ecb89566ccee74b74fe4aa",
       "icon_key": "0531817a0650576ead1e28a0dbe7ad590e48ae25583deaac86720e01d596655c"
     },
     {
@@ -642,14 +642,14 @@
     {
       "name": "ps5-spotify-card",
       "filename": "spotify-card.elf",
-      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.2/spotify-card.elf",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.3/spotify-card.elf",
       "source": "https://github.com/Maksio2019/ps5-spotify-card/releases",
-      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.2/spotify-card.elf",
-      "description": "v0.6.2",
+      "source_direct": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.3/spotify-card.elf",
+      "description": "v0.6.3",
       "last_update": "2026-12-29",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "category": "Uncategorized",
-      "checksum": "e09f5d784657d3c7bec504daa5eced5b624edc08bbb5d79f204f1491c8a15996",
+      "checksum": "1043a1e7cc259de00e858bb0a519cb29c6f8d666296dc1625911f4047fd39961",
       "icon_key": "1ddfdb01ee4584597574a9b3256d04025fb6861490e3ad794c94af179b8cc6a3"
     },
     {
