@@ -1,5 +1,10 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:heydemoura/ps5-hltb
+github:X-F1REBALL-X/dualsense-turbo
+github:Jlozde/PS5-Thermal-Doctor
+github:0xZ3n0x/BlueV
+github:rawalakshay/fps-monitor-panel
 github:jpemendonca/BlueBird
 github:heydemoura/ps5-memcard
 github:blitzaceking-ux/AnyACE-PS5
