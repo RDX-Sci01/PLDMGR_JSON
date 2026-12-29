@@ -1,5 +1,7 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:AngelLopezTorres/ps5-wireless-pads
+github:Iziman127/ps5-dualsense-deadzone
 github:griches/PS5_DevTools
 github:eladharels/PS5-NetDis
 github:heydemoura/ps5-hltb
