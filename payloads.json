@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5-hud-dualsense-overlay",
+      "filename": "ps5-hud-dualsense-overlay-v1.0.0.elf",
+      "url": "https://github.com/erickdavestech/ps5-hud-dualsense-overlay/releases/download/v1.0.0/ps5-hud-dualsense-overlay-v1.0.0.elf",
+      "source": "https://github.com/erickdavestech/ps5-hud-dualsense-overlay/releases",
+      "source_direct": "https://github.com/erickdavestech/ps5-hud-dualsense-overlay/releases/download/v1.0.0/ps5-hud-dualsense-overlay-v1.0.0.elf",
+      "description": "PS5 HUD and DualSense Controller Overlay v1.0.0",
+      "last_update": "2026-10-05",
+      "version": "v1.0.0",
+      "category": "Uncategorized",
+      "checksum": "616f67eb96b560992689658cd68d10316ff49f68ec246014a487b545869d9e3e",
+      "icon_key": "d3467279ce6eca35910c1ba81eaea2001f2a1b515de125ad368478a6fbc0aa54"
+    },
+    {
       "name": "ps5-dualsense-deadzone",
       "filename": "ps5-dualsense-deadzone.elf",
       "url": "https://github.com/Iziman127/ps5-dualsense-deadzone/releases/download/v0.1/ps5-dualsense-deadzone.elf",
@@ -329,15 +342,15 @@
     },
     {
       "name": "ghostcontrol-8bitdo",
-      "filename": "GC_v0.8_8bitdo.elf",
-      "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.8/GC_v0.8_8bitdo.elf",
+      "filename": "GC_v0.8.1_8bitdo.elf",
+      "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.8.1/GC_v0.8.1_8bitdo.elf",
       "source": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases",
-      "source_direct": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.8/GC_v0.8_8bitdo.elf",
-      "description": "v0.8",
-      "last_update": "2026-12-20",
-      "version": "v0.8",
+      "source_direct": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.8.1/GC_v0.8.1_8bitdo.elf",
+      "description": "v0.8.1",
+      "last_update": "2026-12-29",
+      "version": "v0.8.1",
       "category": "Uncategorized",
-      "checksum": "7ade3e266638369f926ae3422e5f192ed4a528fe52585c9be45769da71e510af",
+      "checksum": "5909824650b0d2c056751fba254c4abbe5a7f90ec61b5bb93f0216fe7553e30e",
       "icon_key": "f5319139a4eb12535e1f83731a287dc81781874010d4f94d6994e926aaf2c9f5"
     },
     {
