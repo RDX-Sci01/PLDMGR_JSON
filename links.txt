@@ -1,5 +1,7 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:griches/PS5_DevTools
+github:eladharels/PS5-NetDis
 github:heydemoura/ps5-hltb
 github:X-F1REBALL-X/dualsense-turbo
 github:Jlozde/PS5-Thermal-Doctor
