@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "RecompStore",
+      "filename": "RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.3/RecompStore-Installer.elf",
+      "source": "https://github.com/elripalda/RecompStore/releases",
+      "source_direct": "https://github.com/elripalda/RecompStore/releases/download/v4.0.3/RecompStore-Installer.elf",
+      "description": "RecompStore 4.0.3",
+      "last_update": "2026-12-27",
+      "version": "v4.0.3",
+      "category": "Uncategorized",
+      "checksum": "4180618c2e6e360cb20d09be7902ef5c01cf4690e1ec0ea3e56b27bbd9cee230",
+      "icon_key": "657fbff72574b69bf26274cf49c1d0e82024b2d2f750b3b9871e90dedf15c45f"
+    },
+    {
       "name": "ps5-hud-dualsense-overlay",
       "filename": "ps5-hud-dualsense-overlay-v1.0.0.elf",
       "url": "https://github.com/erickdavestech/ps5-hud-dualsense-overlay/releases/download/v1.0.0/ps5-hud-dualsense-overlay-v1.0.0.elf",
