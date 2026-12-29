@@ -1,5 +1,9 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:JunMoXiaoQiu/ps5-heatline
+github:tiancheng91/ps5-unicontroller
+github:abcde6543/PS5-NTFS-BROWSER
+github:porhe911/App-Title
 github:holdmysocks/ps5-tailscale
 github:consolecenterstudio/ps5-backup-center
 github:natkokrasevac/PS5-HLTB
