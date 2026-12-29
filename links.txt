@@ -1,5 +1,9 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:holdmysocks/ps5-tailscale
+github:consolecenterstudio/ps5-backup-center
+github:natkokrasevac/PS5-HLTB
+github:0xZ3n0x/orangehud
 github:coru182/PS5-Control-Hub
 github:Blaze414/ps5-theme
 github:kh-mitya/ghostcontrol-8bitdo
