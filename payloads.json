@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5-dualsense-deadzone",
+      "filename": "ps5-dualsense-deadzone.elf",
+      "url": "https://github.com/Iziman127/ps5-dualsense-deadzone/releases/download/v0.1/ps5-dualsense-deadzone.elf",
+      "source": "https://github.com/Iziman127/ps5-dualsense-deadzone/releases",
+      "source_direct": "https://github.com/Iziman127/ps5-dualsense-deadzone/releases/download/v0.1/ps5-dualsense-deadzone.elf",
+      "description": "v0.1",
+      "last_update": "2026-10-13",
+      "version": "v0.1",
+      "category": "Uncategorized",
+      "checksum": "a9ea11297b58f66d1ba693c53c4a4e4bbad37ec455fc9bb0b56dc16e2c6ddbfa",
+      "icon_key": "711695e44f080fc191e84ff476615a228477de5273d160a44073eceea4999494"
+    },
+    {
       "name": "PS5_DevTools",
       "filename": "ps5devtools.elf",
       "url": "https://github.com/griches/PS5_DevTools/releases/download/v0.1.0/ps5devtools.elf",
