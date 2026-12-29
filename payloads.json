@@ -338,7 +338,7 @@
       "version": "v2.05",
       "category": "Uncategorized",
       "checksum": "0906ffa677cc9a0e634b9d79d7dd517e46c3a56a56e06b5bbc8f4b0f48fc5689",
-      "icon_key": "767815b5186511db77e1d028bf7b8f674aad9d9500fa41db4ad20858f3fb8944"
+      "icon_key": "06e0ba5e40f68bc37626ff59b3605ceb9f105ff31b1031aa2cc8795392d845d0"
     },
     {
       "name": "ps5-theme.elf",
@@ -351,7 +351,7 @@
       "version": "v2.05",
       "category": "Uncategorized",
       "checksum": "954a9df6543a95e64cab7e18c8d5820a94b88700d5b0681a7b917fffc87b7a66",
-      "icon_key": "767815b5186511db77e1d028bf7b8f674aad9d9500fa41db4ad20858f3fb8944"
+      "icon_key": "d84a9b9dbb6a02f5aa772313eb8a59ab7fae4e303e033670a300f93f2dd73cfe"
     },
     {
       "name": "ghostcontrol-8bitdo",
@@ -1187,14 +1187,14 @@
     {
       "name": "onionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta10/OnionHEN.elf",
-      "description": "OnionHEN v1.0.0-beta10",
-      "last_update": "2026-12-21",
-      "version": "v1.0.0-beta10",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
+      "description": "OnionHEN v1.1.0",
+      "last_update": "2026-12-29",
+      "version": "v1.1.0",
       "category": "Uncategorized",
-      "checksum": "5da49a32c9b555e075834224e10ef788bf6b8fb0978ddb7dac501795b2b0f44b",
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
       "icon_key": "e826da23aba8785f751289babd28c8636bc4220076ea2cb1618bd5f274fcb3ac"
     },
     {
