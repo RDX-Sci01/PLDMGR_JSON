@@ -161,14 +161,14 @@
     {
       "name": "ps5-memcard",
       "filename": "ps5-memcard.elf",
-      "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.5.0/ps5-memcard.elf",
+      "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.6.0/ps5-memcard.elf",
       "source": "https://github.com/heydemoura/ps5-memcard/releases",
-      "source_direct": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.5.0/ps5-memcard.elf",
-      "description": "v0.5.0",
+      "source_direct": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.6.0/ps5-memcard.elf",
+      "description": "v0.6.0",
       "last_update": "2026-12-29",
-      "version": "v0.5.0",
+      "version": "v0.6.0",
       "category": "Uncategorized",
-      "checksum": "7670f2cca93b8416d2475cee0357ad8f612cf006e531e6690d020ebe48636b9b",
+      "checksum": "0bdad040c6b4bd2303863601d932a6583b6ef84360a7f520567ac5b410be912b",
       "icon_key": "34f1ff81d648a65f5cfe1369247f23822646d2416541123755073858e3d720d7"
     },
     {
