@@ -30,15 +30,15 @@
     },
     {
       "name": "plancia",
-      "filename": "plancia_v0.20.elf",
-      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.20/plancia_v0.20.elf",
+      "filename": "plancia_v0.21.elf",
+      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.21/plancia_v0.21.elf",
       "source": "https://github.com/Nakashiko/plancia/releases",
-      "source_direct": "https://github.com/Nakashiko/plancia/releases/download/v0.20/plancia_v0.20.elf",
-      "description": "Plancia 0.20",
+      "source_direct": "https://github.com/Nakashiko/plancia/releases/download/v0.21/plancia_v0.21.elf",
+      "description": "Plancia 0.21",
       "last_update": "2026-12-30",
-      "version": "v0.20",
+      "version": "v0.21",
       "category": "Uncategorized",
-      "checksum": "d6473766a9c1295dbc76bc4c0efb02aca875ed8f3a6f70f6391c8e39db3c981c",
+      "checksum": "04f5d99a9119de20324d04dc8f0109358eb39e07c5e5face98edc5f14d499b9b",
       "icon_key": "4c85194e39bbf8f9d23d1edba5a361545214291b5da8c18feedbb0798ab350e5"
     },
     {
