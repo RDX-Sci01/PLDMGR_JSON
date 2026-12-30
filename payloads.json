@@ -965,15 +965,15 @@
     },
     {
       "name": "ps5-disk-space-analyzer",
-      "filename": "disk-space-analyzer-v1.6.2.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
+      "filename": "disk-space-analyzer-v1.7.0.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.7.0/disk-space-analyzer-v1.7.0.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases",
-      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
-      "description": "v1.6.2",
-      "last_update": "2026-12-04",
-      "version": "v1.6.2",
+      "source_direct": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.7.0/disk-space-analyzer-v1.7.0.elf",
+      "description": "v1.7.0",
+      "last_update": "2026-12-30",
+      "version": "v1.7.0",
       "category": "Uncategorized",
-      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
+      "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
       "icon_key": "b9a7f18bf4a06f3e85e87b1f7c2b91782d32af8b971faf287de6ca625a344444"
     },
     {
@@ -1083,14 +1083,14 @@
     {
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
       "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
-      "description": "NeoEnabler 0.9.0",
-      "last_update": "2026-12-29",
-      "version": "v0.9.0",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
+      "description": "NeoEnabler 0.9.1",
+      "last_update": "2026-12-30",
+      "version": "v0.9.1",
       "category": "Uncategorized",
-      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
       "icon_key": "090a3060c9b0ac2419c5de653ed03a81f10ed773b4d829cb0c10c8798a56f9a6"
     },
     {
@@ -1130,7 +1130,7 @@
       "version": "v0.0.1",
       "category": "Uncategorized",
       "checksum": "77cdae56b7d965f7e26d15ffc5841c064e0785067d98dc9e3be20e1ab5cb1b5e",
-      "icon_key": "8a559cc35d13e8b4aaa1081460cc569aa6a9ff69677f1e9cd7f90c782377cf28"
+      "icon_key": "ed7eeb69f282ce2fa3aff9668d40bdc9dbd0804672d9e7155a4a7b91d2c899cf"
     },
     {
       "name": "OmniPad-PS5",
