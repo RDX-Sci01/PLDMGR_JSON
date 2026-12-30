@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "plancia",
+      "filename": "plancia_v0.17.elf",
+      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.17/plancia_v0.17.elf",
+      "source": "https://github.com/Nakashiko/plancia/releases",
+      "source_direct": "https://github.com/Nakashiko/plancia/releases/download/v0.17/plancia_v0.17.elf",
+      "description": "Plancia 0.17",
+      "last_update": "2026-12-30",
+      "version": "v0.17",
+      "category": "Uncategorized",
+      "checksum": "92fde6b8fb21fe95726d7d7fc82bd02729f97fd216a8448d678a2b28caee4054",
+      "icon_key": "4c85194e39bbf8f9d23d1edba5a361545214291b5da8c18feedbb0798ab350e5"
+    },
+    {
       "name": "OpenPSApp",
       "filename": "openpsapp.elf",
       "url": "https://github.com/marcelorsdd/OpenPSApp/releases/download/v0.3.6/openpsapp.elf",
