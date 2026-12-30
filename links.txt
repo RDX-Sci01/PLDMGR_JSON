@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:menfis911/FGG-PlayPods-GUI
 github:FGGstore/FGG-PlayPods
 github:Nakashiko/plancia
 github:marcelorsdd/OpenPSApp
