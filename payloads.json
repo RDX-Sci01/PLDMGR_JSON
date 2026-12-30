@@ -30,15 +30,15 @@
     },
     {
       "name": "plancia",
-      "filename": "plancia_v0.19.elf",
-      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.19/plancia_v0.19.elf",
+      "filename": "plancia_v0.20.elf",
+      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.20/plancia_v0.20.elf",
       "source": "https://github.com/Nakashiko/plancia/releases",
-      "source_direct": "https://github.com/Nakashiko/plancia/releases/download/v0.19/plancia_v0.19.elf",
-      "description": "Plancia 0.19",
+      "source_direct": "https://github.com/Nakashiko/plancia/releases/download/v0.20/plancia_v0.20.elf",
+      "description": "Plancia 0.20",
       "last_update": "2026-12-30",
-      "version": "v0.19",
+      "version": "v0.20",
       "category": "Uncategorized",
-      "checksum": "baf66ed3f71dd76c5c483ff46c364445321b83408f3456f78e6b143582e8acdb",
+      "checksum": "d6473766a9c1295dbc76bc4c0efb02aca875ed8f3a6f70f6391c8e39db3c981c",
       "icon_key": "4c85194e39bbf8f9d23d1edba5a361545214291b5da8c18feedbb0798ab350e5"
     },
     {
@@ -823,14 +823,14 @@
     {
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
-      "description": "v0.6.4",
-      "last_update": "2026-12-27",
-      "version": "v0.6.4",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
+      "description": "v0.6.5",
+      "last_update": "2026-12-30",
+      "version": "v0.6.5",
       "category": "Uncategorized",
-      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
+      "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
       "icon_key": "2d3aac6bf74cad50ac006ff966a2d9d0baf59f3a77407132ad38913eac2b820e"
     },
     {
