@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "FGG-PlayPods-GUI",
+      "filename": "fgg-playpods-gui.elf",
+      "url": "https://github.com/menfis911/FGG-PlayPods-GUI/releases/download/v0.1.5/fgg-playpods-gui.elf",
+      "source": "https://github.com/menfis911/FGG-PlayPods-GUI/releases",
+      "source_direct": "https://github.com/menfis911/FGG-PlayPods-GUI/releases/download/v0.1.5/fgg-playpods-gui.elf",
+      "description": "FGG-PlayPods-GUI — v0.1.5",
+      "last_update": "2026-10-05",
+      "version": "v0.1.5",
+      "category": "Uncategorized",
+      "checksum": "af438dbd138d34ea452db94057d6594b61eafb0692a1bc95d029adfbdc9a61fa",
+      "icon_key": "7f3df012045871e01eb63e4eeeaab38d0a554ef44569adb59a63f34640eda12a"
+    },
+    {
       "name": "FGG-PlayPods",
       "filename": "fgg-playpods.elf",
       "url": "https://github.com/FGGstore/FGG-PlayPods/releases/download/1.0/fgg-playpods.elf",
