@@ -1,5 +1,6 @@
 # PS5 Payload Manager - Payload Sources
 # --- GitHub repositories ----
+github:marcelorsdd/OpenPSApp
 github:elripalda/RecompStore
 github:erickdavestech/ps5-hud-dualsense-overlay
 github:AngelLopezTorres/ps5-wireless-pads
