@@ -796,15 +796,15 @@
     },
     {
       "name": "ps5-account-tools",
-      "filename": "ps5-account-tools-v1.3.elf",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "filename": "ps5-account-tools-v1.4.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.4/ps5-account-tools-v1.4.elf",
       "source": "https://github.com/MangoScango/ps5-account-tools/releases",
-      "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
-      "description": "v1.3",
-      "last_update": "2026-12-19",
-      "version": "v1.3",
+      "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.4/ps5-account-tools-v1.4.elf",
+      "description": "v1.4",
+      "last_update": "2026-12-30",
+      "version": "v1.4",
       "category": "Uncategorized",
-      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
+      "checksum": "a0ab0a3d9e091c408dfe646da66bf1886b2aa290cb929f4d09b871e524ebf407",
       "icon_key": "a24cd029f85c62b36a5655fc32cfe406effaca55aed7ba4cf998a9434b807abe"
     },
     {
