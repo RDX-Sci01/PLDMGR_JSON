@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "FGG-PlayPods",
+      "filename": "fgg-playpods.elf",
+      "url": "https://github.com/FGGstore/FGG-PlayPods/releases/download/1.0/fgg-playpods.elf",
+      "source": "https://github.com/FGGstore/FGG-PlayPods/releases",
+      "source_direct": "https://github.com/FGGstore/FGG-PlayPods/releases/download/1.0/fgg-playpods.elf",
+      "description": "FGG-PlayPods 1.0",
+      "last_update": "2026-09-26",
+      "version": "1.0",
+      "category": "Uncategorized",
+      "checksum": "9ee1958ec24e4a927992fea9ee202f5a173756091bd3abc02ebf4d2d686211a4",
+      "icon_key": "bfca7f592267fd9f3901eab111e7a7d047467e12fb0a38de690668d50ee63b00"
+    },
+    {
       "name": "plancia",
       "filename": "plancia_v0.18.elf",
       "url": "https://github.com/Nakashiko/plancia/releases/download/v0.18/plancia_v0.18.elf",
