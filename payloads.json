@@ -3,6 +3,18 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "OpenPSApp",
+      "filename": "openpsapp.elf",
+      "url": "https://github.com/marcelorsdd/OpenPSApp/releases/download/v0.3.5/openpsapp.elf",
+      "source": "https://github.com/marcelorsdd/OpenPSApp/releases",
+      "source_direct": "https://github.com/marcelorsdd/OpenPSApp/releases/download/v0.3.5/openpsapp.elf",
+      "last_update": "2026-11-30",
+      "version": "v0.3.5",
+      "category": "Uncategorized",
+      "checksum": "88929360c46739d889e25e8d66ca2fa4ccb9df0a4c9af22cf302da82daa4e37e",
+      "icon_key": "f1df467d238490d20c841b8600e32c971f30c1c678bb6c2aa91e0dfa1d99f3d0"
+    },
+    {
       "name": "RecompStore",
       "filename": "RecompStore-Installer.elf",
       "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.3/RecompStore-Installer.elf",
