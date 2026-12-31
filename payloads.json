@@ -1496,15 +1496,15 @@
     },
     {
       "name": "etaHEN",
-      "filename": "etaHEN-2.5B.bin",
-      "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
+      "filename": "etaHEN-3.0B.elf",
+      "url": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
       "source": "https://github.com/etaHEN/etaHEN/releases",
-      "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
-      "description": "etaHEN Update 2.5B",
-      "last_update": "2025-12-25",
-      "version": "2.5B",
+      "source_direct": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+      "description": "etaHEN Update 3.0 Beta",
+      "last_update": "2026-12-31",
+      "version": "3.0B",
       "category": "Uncategorized",
-      "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
+      "checksum": "d8c353aadf78469b0cd1f7d77423b1c4922d971e3a64fdb8327be6777334b6e1",
       "icon_key": "26da8ca86365aa8d627edf86603e42617eb73cb1c9829b24d803c465914c0c3a"
     },
     {
