@@ -3,6 +3,19 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "ps5-questLamp",
+      "filename": "questLamp-v1.00.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/questLamp-stable/questLamp-v1.00.elf",
+      "source": "https://github.com/RDX-Sci01/ps5-questLamp/releases",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/questLamp-stable/questLamp-v1.00.elf",
+      "description": "QuestLamp Initial Release",
+      "last_update": "2026-12-31",
+      "version": "questLamp-stable",
+      "category": "Uncategorized",
+      "checksum": "1fde4bfe2cba7282cb29e911aa86b58d223d887635f04491b9237235b297ee48",
+      "icon_key": "24c0e1c1587ff06f4dcfc2decefffee4bb221bf6c2fd9d8b7ea6bb013a06d670"
+    },
+    {
       "name": "kstuff-ng-p2k",
       "filename": "kstuff-ng-p2k-1.06.4.elf",
       "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
