@@ -3,30 +3,30 @@
   "icons_url": "icons.json",
   "payloads": [
     {
-      "name": "hltb-query.elf",
-      "filename": "hltb-query.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/hltb-query.elf",
+      "name": "hltb-query_v0.2.0.elf",
+      "filename": "hltb-query_v0.2.0.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/hltb-query_v0.2.0.elf",
       "source": "https://github.com/RDX-Sci01/ps5-questLamp/releases",
-      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/hltb-query.elf",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/hltb-query_v0.2.0.elf",
       "description": "v0.2.0",
       "last_update": "2026-12-31",
       "version": "v0.2.0",
       "category": "Uncategorized",
       "checksum": "5244bfb2a989bb8d51044ceef728b781cb07b2aff99af6a9a1776ae9dbb4d0ba",
-      "icon_key": "8758fdb6626c89d8bf7831eaf8e9cf171504934af1918ca7694704accb00a965"
+      "icon_key": "196060b7b3155800e1490b03925e408d28893c2acadc18955be3616b56f217bd"
     },
     {
-      "name": "questlamp.elf",
-      "filename": "questlamp.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/questlamp.elf",
+      "name": "questlamp_v0.2.0.elf",
+      "filename": "questlamp_v0.2.0.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/questlamp_v0.2.0.elf",
       "source": "https://github.com/RDX-Sci01/ps5-questLamp/releases",
-      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/questlamp.elf",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/questlamp_v0.2.0.elf",
       "description": "v0.2.0",
       "last_update": "2026-12-31",
       "version": "v0.2.0",
       "category": "Uncategorized",
       "checksum": "d3e7b7fb3af8156cb98d3a3cbd8937fa79e48d2ea3dc7cb97da1835879e0df6f",
-      "icon_key": "4690131d451cad859b87c4367ccc0b5925d2ad03c8e41d942215ea504023c1d7"
+      "icon_key": "dd79c0e5f833814bf1b19eb38fc1c6a64f7b31db786cf5c57c37176e06fdaaa0"
     },
     {
       "name": "kstuff-ng-p2k",
@@ -160,12 +160,12 @@
     {
       "name": "hltb-query.elf",
       "filename": "hltb-query.elf",
-      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb-query.elf",
+      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.1/hltb-query.elf",
       "source": "https://github.com/heydemoura/ps5-hltb/releases",
-      "source_direct": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb-query.elf",
-      "description": "v0.3.0",
-      "last_update": "2026-12-30",
-      "version": "v0.3.0",
+      "source_direct": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.1/hltb-query.elf",
+      "description": "v0.3.1",
+      "last_update": "2026-12-31",
+      "version": "v0.3.1",
       "category": "Uncategorized",
       "checksum": "507c57ac636772c5ef7e55163bfc53d7342e6fae522df1e88d7016707120807c",
       "icon_key": "8758fdb6626c89d8bf7831eaf8e9cf171504934af1918ca7694704accb00a965"
@@ -173,14 +173,14 @@
     {
       "name": "hltb.elf",
       "filename": "hltb.elf",
-      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb.elf",
+      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.1/hltb.elf",
       "source": "https://github.com/heydemoura/ps5-hltb/releases",
-      "source_direct": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb.elf",
-      "description": "v0.3.0",
-      "last_update": "2026-12-30",
-      "version": "v0.3.0",
+      "source_direct": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.1/hltb.elf",
+      "description": "v0.3.1",
+      "last_update": "2026-12-31",
+      "version": "v0.3.1",
       "category": "Uncategorized",
-      "checksum": "42130381e5e9c82c2a924bf8b819810f9cd10c750b65d778b20951ff1ae30264",
+      "checksum": "3d5f09d8cb5fd0e5282398f4c2dc2c26f8203e5aebce62450ab1548b7c0c0252",
       "icon_key": "4d70e586f63c40dbf5ec5ea30862a8baf9830ace26adbba086f26ce21896b1ff"
     },
     {
@@ -1517,7 +1517,7 @@
       "last_update": "2026-12-31",
       "version": "3.0B",
       "category": "Uncategorized",
-      "checksum": "d8c353aadf78469b0cd1f7d77423b1c4922d971e3a64fdb8327be6777334b6e1",
+      "checksum": "30494fec48ce597016ee6b5dfb1d325d55aab5e0b93d0aa7d186a8a19923010d",
       "icon_key": "26da8ca86365aa8d627edf86603e42617eb73cb1c9829b24d803c465914c0c3a"
     },
     {
@@ -1639,15 +1639,15 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.21.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+      "filename": "ps5upload-14.0.22.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
-      "description": "v14.0.21",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
+      "description": "v14.0.22",
       "last_update": "2026-12-31",
-      "version": "v14.0.21",
+      "version": "v14.0.22",
       "category": "Uncategorized",
-      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
+      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
       "icon_key": "485919645829456ac6e178bbe59b8d1e7956cdcf9a9c016bf5f48a99936ccf8d"
     },
     {
