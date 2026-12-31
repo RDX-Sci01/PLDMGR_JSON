@@ -3,17 +3,30 @@
   "icons_url": "icons.json",
   "payloads": [
     {
-      "name": "ps5-questLamp",
-      "filename": "questLamp-v1.00.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/questLamp-stable/questLamp-v1.00.elf",
+      "name": "hltb-query.elf",
+      "filename": "hltb-query.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/hltb-query.elf",
       "source": "https://github.com/RDX-Sci01/ps5-questLamp/releases",
-      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/questLamp-stable/questLamp-v1.00.elf",
-      "description": "QuestLamp Initial Release",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/hltb-query.elf",
+      "description": "v0.2.0",
       "last_update": "2026-12-31",
-      "version": "questLamp-stable",
+      "version": "v0.2.0",
       "category": "Uncategorized",
-      "checksum": "1fde4bfe2cba7282cb29e911aa86b58d223d887635f04491b9237235b297ee48",
-      "icon_key": "24c0e1c1587ff06f4dcfc2decefffee4bb221bf6c2fd9d8b7ea6bb013a06d670"
+      "checksum": "5244bfb2a989bb8d51044ceef728b781cb07b2aff99af6a9a1776ae9dbb4d0ba",
+      "icon_key": "8758fdb6626c89d8bf7831eaf8e9cf171504934af1918ca7694704accb00a965"
+    },
+    {
+      "name": "questlamp.elf",
+      "filename": "questlamp.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/questlamp.elf",
+      "source": "https://github.com/RDX-Sci01/ps5-questLamp/releases",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.2.0/questlamp.elf",
+      "description": "v0.2.0",
+      "last_update": "2026-12-31",
+      "version": "v0.2.0",
+      "category": "Uncategorized",
+      "checksum": "d3e7b7fb3af8156cb98d3a3cbd8937fa79e48d2ea3dc7cb97da1835879e0df6f",
+      "icon_key": "4690131d451cad859b87c4367ccc0b5925d2ad03c8e41d942215ea504023c1d7"
     },
     {
       "name": "kstuff-ng-p2k",
