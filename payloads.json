@@ -3,6 +3,32 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "name": "kstuff-ng-p2k-1.06.4.elf",
+      "filename": "kstuff-ng-p2k-1.06.4.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "description": "Kstuff-ng-p2k v1.06.4",
+      "last_update": "2026-12-31",
+      "version": "v1.06-p2k.4",
+      "category": "Uncategorized",
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
+      "icon_key": "898893ac2b72b33e7f3238c6c4cbaa3b51e6dc24e7a478af91e1d06e8e8857f6"
+    },
+    {
+      "name": "kstuff.elf",
+      "filename": "kstuff.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff.elf",
+      "description": "Kstuff-ng-p2k v1.06.4",
+      "last_update": "2026-12-31",
+      "version": "v1.06-p2k.4",
+      "category": "Uncategorized",
+      "checksum": "0e1b1097e49b51db41ab5c0ecfa62b7b36c64f1e89eca4a83be5c038034e3b31",
+      "icon_key": "dc8798e504dabd2fa9f9118c7b63a958787e366ee719b56433017f76e8da66f9"
+    },
+    {
       "name": "FGG-PlayPods-GUI",
       "filename": "fgg-playpods-gui.elf",
       "url": "https://github.com/menfis911/FGG-PlayPods-GUI/releases/download/v0.1.5/fgg-playpods-gui.elf",
