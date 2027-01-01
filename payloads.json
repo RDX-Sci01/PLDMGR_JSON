@@ -3,30 +3,30 @@
   "icons_url": "icons.json",
   "payloads": [
     {
-      "name": "hltb-query_v0.3.2.elf",
-      "filename": "hltb-query_v0.3.2.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.2/hltb-query_v0.3.2.elf",
+      "name": "hltb-query_v0.3.3.elf",
+      "filename": "hltb-query_v0.3.3.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.3/hltb-query_v0.3.3.elf",
       "source": "https://github.com/RDX-Sci01/ps5-questLamp/releases",
-      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.2/hltb-query_v0.3.2.elf",
-      "description": "v0.3.2",
-      "last_update": "2026-12-31",
-      "version": "v0.3.2",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.3/hltb-query_v0.3.3.elf",
+      "description": "v0.3.3",
+      "last_update": "2027-01-01",
+      "version": "v0.3.3",
       "category": "Uncategorized",
       "checksum": "43ddf795c9b7471817aca55bdcf9f8e8463aaa22f6c4a603404ff27ffbfb0c92",
-      "icon_key": "5008e2050d697b85e9bdc39f41201d126201372fe79c84362b9b73464348e18a"
+      "icon_key": "119f6c36e4f4e82e70a77e0ef656a10be073d3a9f0852424b86471102f3c389e"
     },
     {
-      "name": "questlamp_v0.3.2.elf",
-      "filename": "questlamp_v0.3.2.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.2/questlamp_v0.3.2.elf",
+      "name": "questlamp_v0.3.3.elf",
+      "filename": "questlamp_v0.3.3.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.3/questlamp_v0.3.3.elf",
       "source": "https://github.com/RDX-Sci01/ps5-questLamp/releases",
-      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.2/questlamp_v0.3.2.elf",
-      "description": "v0.3.2",
-      "last_update": "2026-12-31",
-      "version": "v0.3.2",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-questLamp/releases/download/v0.3.3/questlamp_v0.3.3.elf",
+      "description": "v0.3.3",
+      "last_update": "2027-01-01",
+      "version": "v0.3.3",
       "category": "Uncategorized",
-      "checksum": "b0b11cf53b415ec90f1f95649ab20e0f8b590130cdac080a8d3d6d3fb6c29b70",
-      "icon_key": "f7af0e55af9d40cd0e0f78af06433e78c573971240ae3a1bc9b51afcb87ebbfc"
+      "checksum": "4ff28c2dae7d39f30da46fa0f4fa340904428060b7dc5dff05a413dbcf4ad6b8",
+      "icon_key": "fdc3a93fdc918d15b3224587668c3ab036c89988aa10ba4fc214eef995a9d29d"
     },
     {
       "name": "kstuff-ng-p2k",
