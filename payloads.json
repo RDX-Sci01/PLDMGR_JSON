@@ -1135,14 +1135,14 @@
     {
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.2/neo-manager.elf",
       "source": "https://github.com/gasb07/NeoEnabler/releases",
-      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
-      "description": "NeoEnabler 0.9.1",
-      "last_update": "2026-12-30",
-      "version": "v0.9.1",
+      "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.2/neo-manager.elf",
+      "description": "NeoEnabler 0.9.2",
+      "last_update": "2027-01-01",
+      "version": "v0.9.2",
       "category": "Uncategorized",
-      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+      "checksum": "b64936443fa23fa46c49022affb6bd91a793dad033967496c9c630a86529d7e2",
       "icon_key": "090a3060c9b0ac2419c5de653ed03a81f10ed773b4d829cb0c10c8798a56f9a6"
     },
     {
