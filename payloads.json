@@ -3,30 +3,30 @@
   "icons_url": "icons.json",
   "payloads": [
     {
-      "name": "resident-fullscreen-v0.1.4.elf",
-      "filename": "resident-fullscreen-v0.1.4.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.4/resident-fullscreen-v0.1.4.elf",
+      "name": "resident-fullscreen-v0.1.5.elf",
+      "filename": "resident-fullscreen-v0.1.5.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.5/resident-fullscreen-v0.1.5.elf",
       "source": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases",
-      "source_direct": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.4/resident-fullscreen-v0.1.4.elf",
-      "description": "v0.1.4",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.5/resident-fullscreen-v0.1.5.elf",
+      "description": "v0.1.5",
       "last_update": "2027-01-02",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "category": "Uncategorized",
-      "checksum": "cc910f379a29226d7eb97247bc2625d4feca6972f9cc4b9e4c392e8fe5bc3858",
-      "icon_key": "6dff63a82def8fb7ad01b0dd5df2284adf931a3c7e8ed10de509a5e841b50cb1"
+      "checksum": "2d179ab3e81db960ff344c0714176ca90d5efa8891a4464bc6cb781bbbdc536b",
+      "icon_key": "8ca0d837922e0ae8f40e5262496eca0765fddcda62e946385ba9a0bb87fea0fc"
     },
     {
-      "name": "resident-stop-v0.1.4.elf",
-      "filename": "resident-stop-v0.1.4.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.4/resident-stop-v0.1.4.elf",
+      "name": "resident-stop-v0.1.5.elf",
+      "filename": "resident-stop-v0.1.5.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.5/resident-stop-v0.1.5.elf",
       "source": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases",
-      "source_direct": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.4/resident-stop-v0.1.4.elf",
-      "description": "v0.1.4",
+      "source_direct": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.5/resident-stop-v0.1.5.elf",
+      "description": "v0.1.5",
       "last_update": "2027-01-02",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "category": "Uncategorized",
-      "checksum": "1fcc3b68f9f514833df348d1bf7efdcce8d41896f5e31bf09807e25bba87d8e1",
-      "icon_key": "d08534b9e69de1c3a689845d8be5155a69adc12c3c05c2dd42a77613af11428f"
+      "checksum": "0ade07bf2b72ed55f39c27642460f4699d665c9c4e88542430acec7e4cabafdb",
+      "icon_key": "657fbff72574b69bf26274cf49c1d0e82024b2d2f750b3b9871e90dedf15c45f"
     },
     {
       "name": "hltb-query_v0.3.4.elf",
