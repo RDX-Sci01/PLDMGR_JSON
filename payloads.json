@@ -1509,15 +1509,15 @@
     },
     {
       "name": "ps5-app-dumper",
-      "filename": "ps5-app-dumper_v2.10.elf",
-      "url": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
+      "filename": "ps5-app-dumper_v2.10.8.elf",
+      "url": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf",
       "source": "https://github.com/EchoStretch/ps5-app-dumper/releases",
-      "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10/ps5-app-dumper_v2.10.elf",
-      "description": "PS5 App Dumper 2.00 Beta PS5 App Dumper 2.10 Beta",
-      "last_update": "2026-10-03",
-      "version": "v2.10",
+      "source_direct": "https://github.com/EchoStretch/ps5-app-dumper/releases/download/v2.10.8/ps5-app-dumper_v2.10.8.elf",
+      "description": "PS5 App Dumper v2.10.8",
+      "last_update": "2027-01-02",
+      "version": "v2.10.8",
       "category": "Uncategorized",
-      "checksum": "c850f1df6f2787824d6ddeeed69ce4144e00569b32135973401c2985cfb0345b",
+      "checksum": "4bd650cdce98e68ec16cd717513144574ce3d5a497269b0fbbcb6eb8629195e0",
       "icon_key": "757d1627b0c509275420d4b667ae21e7531656215b11642fce715170ff18fa4c"
     },
     {
