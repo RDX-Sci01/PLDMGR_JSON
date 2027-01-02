@@ -921,7 +921,7 @@
       "last_update": "2027-01-02",
       "version": "v2.00",
       "category": "Uncategorized",
-      "checksum": "355779ca15af403c5d34f31f79a21c741267d49cca45dea7f8f5e620808c93b8",
+      "checksum": "14133747588f41189325eac17d428f2a8c7bce940a882fc4ecf9c469c0aa190e",
       "icon_key": "e13d36df24a724cb760fe3650884294e5a79ad93fa11521627d71faadea640df"
     },
     {
@@ -934,7 +934,7 @@
       "last_update": "2027-01-02",
       "version": "v2.00",
       "category": "Uncategorized",
-      "checksum": "6b900c5fcd1e263aec36ccc99bd8ead675ba546e2e02bb6229138049330c7200",
+      "checksum": "f840b4c615c1c63ec1e13cf3b6c75137a3621183a8fbfae91644f2cd023a3b6a",
       "icon_key": "e13d36df24a724cb760fe3650884294e5a79ad93fa11521627d71faadea640df"
     },
     {
@@ -1638,6 +1638,19 @@
       "icon_key": "75e7ba76ce278402d20c1894ce37d1e90b2fd02597ecb622a2adff536bf39c69"
     },
     {
+      "name": "wfm-7zip-helper-v26.07-0.elf",
+      "filename": "wfm-7zip-helper-v26.07-0.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/wfm-7zip-helper-v26.07-0.elf",
+      "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/wfm-7zip-helper-v26.07-0.elf",
+      "description": "DualSense Shortcuts & Redesigned Path Management",
+      "last_update": "2026-12-30",
+      "version": "v1.19",
+      "category": "Uncategorized",
+      "checksum": "a67e978de362eac5f0b368fe86c8bfe9c8c60c06c6af573791d21992723137f8",
+      "icon_key": "3b53222d64c1e2a7e2c3561b750d8221c41e75d58d1b654ec9ddb1a487821406"
+    },
+    {
       "name": "wfm-7zip-helper.elf",
       "filename": "wfm-7zip-helper.elf",
       "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/wfm-7zip-helper.elf",
@@ -1652,15 +1665,15 @@
     },
     {
       "name": "wfm-7zip-helper",
-      "filename": "wfm-7zip-helper-v26.06-1.elf",
-      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-1/wfm-7zip-helper-v26.06-1.elf",
+      "filename": "wfm-7zip-helper-v26.07-0.elf",
+      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.07-0/wfm-7zip-helper-v26.07-0.elf",
       "source": "https://github.com/owendswang/wfm-7zip-helper/releases",
-      "source_direct": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-1/wfm-7zip-helper-v26.06-1.elf",
-      "description": "Rebuild to support FW 14.xx",
-      "last_update": "2026-12-22",
-      "version": "v26.06-1",
+      "source_direct": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.07-0/wfm-7zip-helper-v26.07-0.elf",
+      "description": "Update to v26.07",
+      "last_update": "2027-01-02",
+      "version": "v26.07-0",
       "category": "Uncategorized",
-      "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
+      "checksum": "a67e978de362eac5f0b368fe86c8bfe9c8c60c06c6af573791d21992723137f8",
       "icon_key": "418554c041c5266e9086249dd6b90be34de94cb4bcbb6e4f369b8e3cbc5c2a66"
     },
     {
