@@ -1016,30 +1016,17 @@
       "icon_key": "6283134d56a171df338fa515d391966a1c8b9dd1a92c21d29dfcf6bfa80bb2c3"
     },
     {
-      "name": "kstuff-14xx.elf",
-      "filename": "kstuff-14xx.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
-      "description": "Kstuff-NG v1.06",
-      "last_update": "2026-12-26",
-      "version": "v1.06",
-      "category": "Uncategorized",
-      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
-      "icon_key": "12f77741d01c8aaf9ee7d08b264f36bf2e0ca59a304785ae80844fc17f0691a0"
-    },
-    {
-      "name": "kstuff.elf",
+      "name": "kstuff-ng",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.07/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
-      "description": "Kstuff-NG v1.06",
-      "last_update": "2026-12-26",
-      "version": "v1.06",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.07/kstuff.elf",
+      "description": "Kstuff-NG v1.07",
+      "last_update": "2027-01-02",
+      "version": "v1.07",
       "category": "Uncategorized",
-      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
-      "icon_key": "dc8798e504dabd2fa9f9118c7b63a958787e366ee719b56433017f76e8da66f9"
+      "checksum": "3b74121ed706cb3181c1ff5c0c4b2951016aa89f943f676c5e87a91bcacebe43",
+      "icon_key": "859a0eb3087d38c1197b80d9093803f2a83308c36f8886781aa3335248357f6d"
     },
     {
       "name": "ps5-disk-space-analyzer",
