@@ -289,15 +289,15 @@
     },
     {
       "name": "AnyACE-PS5",
-      "filename": "AnyACE-PS5-0.9.3-beta.elf",
-      "url": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases/download/v0.9.3-beta/AnyACE-PS5-0.9.3-beta.elf",
+      "filename": "AnyACE-PS5-0.9.4-beta.elf",
+      "url": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases/download/v0.9.4-beta/AnyACE-PS5-0.9.4-beta.elf",
       "source": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases",
-      "source_direct": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases/download/v0.9.3-beta/AnyACE-PS5-0.9.3-beta.elf",
-      "description": "AnyACE 0.9.3-beta",
-      "last_update": "2026-11-17",
-      "version": "v0.9.3-beta",
+      "source_direct": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases/download/v0.9.4-beta/AnyACE-PS5-0.9.4-beta.elf",
+      "description": "AnyACE 0.9.4-beta",
+      "last_update": "2027-01-02",
+      "version": "v0.9.4-beta",
       "category": "Uncategorized",
-      "checksum": "bdfe6133be9bba4d85d5ed4763874fa1a6b7c1982c6f6379919be3e29b6c6207",
+      "checksum": "416f02a36ed11a073811d8b198b1cca3f3d69f24323136e0bc175ae35dea44c9",
       "icon_key": "86b65d5d20f770c8115dc2906f9dcbd0e844ba5de369c6232e94d1fc21bf9a5d"
     },
     {
