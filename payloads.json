@@ -849,14 +849,14 @@
     {
       "name": "PS5HomeScreenManager",
       "filename": "HomeScreenManager.elf",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/HomeScreenManager.elf",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/HomeScreenManager.elf",
       "source": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases",
-      "source_direct": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/HomeScreenManager.elf",
-      "description": "v2.5",
-      "last_update": "2026-12-24",
-      "version": "v2.5",
+      "source_direct": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/HomeScreenManager.elf",
+      "description": "v2.6",
+      "last_update": "2027-01-02",
+      "version": "v2.6",
       "category": "Uncategorized",
-      "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
+      "checksum": "ccaae84900e9bee092530df7345e460b5d6e644a5482877a45ad7d0d0d142eb6",
       "icon_key": "e6bce4cc79235a74759632817921b726c9b3e2d88f4a7bcc23b280834b448b15"
     },
     {
